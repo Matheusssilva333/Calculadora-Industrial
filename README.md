@@ -1,14 +1,15 @@
-Calculadora Industrial
+# Calculadora Industrial
 
 
-Objetivo: O objetivo dessa calculadora é realizar cálculos mecânicos além das operações básicas.
+# Objetivo: 
+O objetivo dessa calculadora é realizar cálculos mecânicos além das operações básicas.
 
-Linguagens e Tecnologias usadas:
+# Linguagens e Tecnologias usadas:
 - HTML
 - CSS
 - Javascript
 
-Funcionalidades: 
+# Funcionalidades: 
 - Soma
 - Subtração
 - Divisão
@@ -17,4 +18,5 @@ Funcionalidades:
 - Cálculo de Torque
 - Cálculo de Potência
 
-Observação: O Cálculo de RPM da Calculadora é para motores elétricos.
+# Observação: 
+O Cálculo de RPM da Calculadora é para motores elétricos.
